@@ -6,3 +6,4 @@ data/store.json
 .DS_Store
 node_modules/
 tools/
+.vercel
